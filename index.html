@@ -28,7 +28,7 @@
 <body>
 <header>
   <h1>سياسة الخصوصية — Planthys</h1>
-  <p>آخر تحديث: 7 ديسمبر 2026</p>
+  <p>آخر تحديث: 26 ديسمبر 2026</p>
   <p class="lang"><a href="#en" style="color:#fff">English version below</a></p>
 </header>
 <main>
@@ -51,6 +51,7 @@
     <li>سجل العناية، وفحوصات الماء، وملاحظات النمو، ومحاولات الإكثار، والتشخيصات المحفوظة، والمناطق التي تنشئها في منزلك.</li>
     <li>إعداداتك: اللغة، وقت التذكير، وخياراتك في الخصوصية.</li>
     <li>التذكيرات إشعارات محلية يجدولها هاتفك. لا نرسل إشعارات من خوادمنا.</li>
+    <li>لا يُرسَل إلينا شيء من ذلك إلا عند استخدام ميزة ذكاء اصطناعي وافقت عليها، ومنها الترجمة. وتبيّن الأقسام أدناه ما ترسله كل ميزة بالتحديد.</li>
   </ul>
 </section>
 
@@ -76,13 +77,14 @@
   </ul>
   <h3>الترجمة</h3>
   <ul>
-    <li>عند استخدام التطبيق بالعربية، وبعد موافقتك على مشاركة المساعد، قد تُرسَل نصوص لترجمتها تلقائيًا: أسماء نباتاتك وأحواضك وكائناتك، ونصائح العناية ونصوص الأدلة، ومعلومات العناية المحفوظة لنباتاتك، ونصوص التشخيصات التي حفظتها.</li>
+    <li>بعد موافقتك على مشاركة المساعد، قد تُرسَل النصوص المكتوبة باللغة الأخرى (النص الإنجليزي حين يكون التطبيق بالعربية، والنص العربي حين يكون بالإنجليزية) لترجمتها تلقائيًا: أسماء نباتاتك وأحواضك وكائناتك، ونصائح العناية ونصوص الأدلة، ومعلومات العناية المحفوظة لنباتاتك، ونصوص التشخيصات التي حفظتها. أما ملاحظاتك في سجل النمو فلا تُرسَل إلا إذا ضغطت زر ترجمة الملاحظات.</li>
   </ul>
   <h3>إلى أين تذهب</h3>
   <ul>
     <li>إلى خادم Planthys (يعمل على Cloudflare)، ثم إلى <strong>Anthropic</strong>، مزوّد نموذج الذكاء الاصطناعي Claude، لمعالجتها وإعادة النتيجة.</li>
     <li>صور التعرّف على النباتات فقط تُرسَل أيضًا من خادمنا إلى <strong>Pl@ntNet</strong>، خدمة للتعرّف على النباتات تديرها مؤسسات بحثية فرنسية، لتقترح أسماء محتملة يتحقق منها Claude. تُرسَل الصورة وحدها، دون معرّف التثبيت أو حسابك. تذكر Pl@ntNet أنها لا تحفظ الصور، وأنها تُبقيها في الذاكرة أثناء التعرّف فقط، وتسجّل وقت الطلب لحساب الاستخدام: <a href="https://my.plantnet.org/terms_of_use">my.plantnet.org/terms_of_use</a>. لا تُرسَل إليها صور الأسماك أو الأحواض أو التشخيص.</li>
-    <li>خادمنا <strong>لا يحفظ</strong> صورك ولا أسئلتك ولا الإجابات، ولا يكتبها في سجلاته.</li>
+    <li>خادمنا <strong>لا يحفظ</strong> صورك ولا أسئلتك، ولا يكتبها ولا الإجابات في سجلاته.</li>
+    <li>تُحفظ نتيجة فحص الصورة 10 دقائق فقط، تحت رمز عشوائي ينشئه هاتفك لذلك الفحص ولا يرتبط بك ولا بحسابك، حتى إذا انقطع الاتصال قبل وصولها أمكن لزر «أعد إرسال الصورة» جلبها مجددًا دون استهلاك فحص آخر. لا يمكن جلبها إلا بإرسال الصورة نفسها مرة أخرى. ثم تُحذف.</li>
     <li>تذكر Anthropic أنها لا تستخدم هذه البيانات لتدريب نماذجها، وأنها تحذفها خلال 30 يومًا، إلا ما يلزم الاحتفاظ به لأسباب أمنية أو قانونية. تعالجها وفق شروطها وسياسة الخصوصية الخاصة بها: <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>.</li>
     <li>النتائج تُحفظ على هاتفك فقط إذا اخترت حفظها.</li>
   </ul>
@@ -136,16 +138,6 @@
 </section>
 
 <section>
-  <h2>الموقع التقريبي (في الإصدارات التي تتضمن الميزة)</h2>
-  <ul>
-    <li>ميزة «الطقس والنباتات القريبة» اختيارية، ولا تعمل إلا إذا اخترت مدينة أو سمحت باستخدام موقعك.</li>
-    <li>يُقرَّب الموقع إلى نحو 11 كم قبل إرساله، ولا يُرسَل موقعك الدقيق.</li>
-    <li>يُرسَل الموقع المقرَّب إلى خادمنا، ثم إلى Open-Meteo (الطقس) و iNaturalist (النباتات المرصودة قريبًا).</li>
-    <li>لا يُستخدم الموقع لأي غرض آخر، ولا في الخلفية.</li>
-  </ul>
-</section>
-
-<section>
   <h2>خدمات أخرى يتصل بها التطبيق</h2>
   <ul>
     <li><strong>ويكيميديا كومنز:</strong> صور أدلة الأنواع، والصور المرجعية التي تظهر مع نتيجة المسح، تُحمَّل منها مباشرة، فترى عنوان IP الخاص بك عند تحميل الصورة. وللعثور على الصور المرجعية يبحث خادمنا عن أسماء الأنواع التي تم التعرّف عليها في ويكي بيانات وويكيميديا كومنز؛ تُرسَل هذه الأسماء فقط، ولا تُرسَل صورتك ولا أي بيانات عنك أبدًا.</li>
@@ -168,7 +160,6 @@
     <li><strong>الكاميرا:</strong> لالتقاط صور المسح والتشخيص وصور مجموعتك.</li>
     <li><strong>الصور:</strong> لاختيار صورة لنبتة أو حوض من معرضك.</li>
     <li><strong>الإشعارات:</strong> لتذكيرات العناية.</li>
-    <li><strong>الموقع:</strong> لميزة الطقس والنباتات القريبة فقط، وعند طلبك.</li>
   </ul>
 </section>
 
@@ -178,6 +169,7 @@
     <li>لا إعلانات، ولا أدوات تحليل أو تتبّع.</li>
     <li>لا نبيع بياناتك ولا نشاركها لأغراض تسويقية.</li>
     <li>لا نحفظ صورك أو مجموعتك على خوادمنا.</li>
+    <li>لا يستخدم التطبيق موقعك ولا يطلب إذن الموقع.</li>
   </ul>
 </section>
 
@@ -189,7 +181,8 @@
 <section>
   <h2>التغييرات والتواصل</h2>
   <p>قد نحدّث هذه السياسة عند تغيّر التطبيق، وسنغيّر تاريخ «آخر تحديث» أعلاه.</p>
-  <p>للأسئلة أو طلبات الحذف: <a href="mailto:mustafaqaddoori011@gmail.com">mustafaqaddoori011@gmail.com</a></p>
+  <p>للأسئلة أو للمساعدة في حذف حسابك: <a href="mailto:mustafaqaddoori011@gmail.com">mustafaqaddoori011@gmail.com</a></p>
+  <p>إذا راسلتنا بالبريد، ومن ذلك «التواصل مع الدعم» و«الإبلاغ عن هذه الإجابة» في التطبيق، يصلنا عنوان بريدك وما تتضمنه رسالتك. الإبلاغ عن إجابة المساعد يقتبس السؤال والإجابة، والرسالتان تذكران إصدار التطبيق. ترى الرسالة كاملة في تطبيق بريدك قبل إرسالها. نستخدمها للرد عليك ولإصلاح المشكلة فقط.</p>
 </section>
 
 <hr>
@@ -198,7 +191,7 @@
 
 <section>
   <h2>Planthys Privacy Policy</h2>
-  <p class="muted">Last updated: 7 December 2026</p>
+  <p class="muted">Last updated: 26 December 2026</p>
   <h3>Summary</h3>
   <ul>
     <li>Your plants, aquariums, photos and care history are stored <strong>on your phone only</strong>. We don't hold a copy.</li>
@@ -216,6 +209,7 @@
     <li>Care history, water tests, growth notes, propagation attempts, saved diagnoses, and the zones you create in your home.</li>
     <li>Your settings: language, reminder time and privacy choices.</li>
     <li>Reminders are local notifications scheduled by your phone. We don't send notifications from our servers.</li>
+    <li>None of this is sent to us unless you use an AI feature you have agreed to, translation included. The sections below list exactly what each one sends.</li>
   </ul>
 </section>
 
@@ -241,13 +235,14 @@
   </ul>
   <h3>Translation</h3>
   <ul>
-    <li>When you use the app in Arabic and have agreed to assistant sharing, text may be sent to be translated automatically: the names of your plants, aquariums and livestock, care tips and guide text, your plants' saved care information, and the text of diagnoses you saved.</li>
+    <li>Once you have agreed to assistant sharing, text written in the other language (English text while the app is in Arabic, Arabic text while it is in English) may be sent to be translated automatically: the names of your plants, aquariums and livestock, care tips and guide text, your plants' saved care information, and the text of diagnoses you saved. Your notes in a plant's growth journal are sent only when you tap the button to translate them.</li>
   </ul>
   <h3>Where it goes</h3>
   <ul>
     <li>To the Planthys server (running on Cloudflare), then to <strong>Anthropic</strong>, the provider of the Claude AI model, which processes it and returns the result.</li>
     <li>Plant identification photos only are also sent from our server to <strong>Pl@ntNet</strong>, a plant identification service run by French research institutes, to suggest likely names that Claude then checks. Only the photo is sent, not your install ID or account. Pl@ntNet states that it does not store photos, keeps them in memory only while identifying, and records when a request was made to count usage: <a href="https://my.plantnet.org/terms_of_use">my.plantnet.org/terms_of_use</a>. Fish, aquarium and diagnosis photos are not sent to it.</li>
-    <li>Our server <strong>does not store</strong> your photos, questions or answers, and doesn't write them to its logs.</li>
+    <li>Our server <strong>does not store</strong> your photos or questions, and doesn't write them or the answers to its logs.</li>
+    <li>The answer to a photo scan is kept for 10 minutes, under a random code your phone makes for that scan and not linked to you or your account, so that if your connection drops before it arrives, "Retry this photo" can fetch it again without using another scan. It can only be fetched by sending the same photo again. Then it is deleted.</li>
     <li>Anthropic states that it does not use this data to train its models and deletes it within 30 days, except where it must keep it for safety or legal reasons. It handles the data under its own terms and privacy policy: <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>.</li>
     <li>Results are saved on your phone only, and only if you choose to save them.</li>
   </ul>
@@ -301,16 +296,6 @@
 </section>
 
 <section>
-  <h2>Approximate location (in versions that include the feature)</h2>
-  <ul>
-    <li>The "weather and nearby plants" feature is optional, and only works if you pick a city or allow your location.</li>
-    <li>The location is rounded to about 11 km before it is sent. Your precise location is never sent.</li>
-    <li>The rounded location goes to our server, then to Open-Meteo (weather) and iNaturalist (plants observed nearby).</li>
-    <li>Location isn't used for anything else, and never in the background.</li>
-  </ul>
-</section>
-
-<section>
   <h2>Other services the app contacts</h2>
   <ul>
     <li><strong>Wikimedia Commons:</strong> species guide photos, and the reference photos shown with a scan result, load directly from it, so it sees your IP address when a photo loads. To find a scan's reference photos, our server looks up the identified species names on Wikidata and Wikimedia Commons; only those names are sent, never your photo or details about you.</li>
@@ -333,7 +318,6 @@
     <li><strong>Camera:</strong> to take scan and diagnosis photos, and photos for your collection.</li>
     <li><strong>Photos:</strong> to choose a photo of a plant or tank from your gallery.</li>
     <li><strong>Notifications:</strong> for care reminders.</li>
-    <li><strong>Location:</strong> only for the weather and nearby plants feature, and only when you ask for it.</li>
   </ul>
 </section>
 
@@ -343,6 +327,7 @@
     <li>No ads, no analytics or tracking tools.</li>
     <li>We don't sell your data or share it for marketing.</li>
     <li>We don't store your photos or your collection on our servers.</li>
+    <li>The app doesn't use your location or ask for location permission.</li>
   </ul>
 </section>
 
@@ -354,7 +339,8 @@
 <section>
   <h2>Changes and contact</h2>
   <p>We may update this policy when the app changes, and will change the "Last updated" date above.</p>
-  <p>Questions or deletion requests: <a href="mailto:mustafaqaddoori011@gmail.com">mustafaqaddoori011@gmail.com</a></p>
+  <p>Questions, or help with deleting your account: <a href="mailto:mustafaqaddoori011@gmail.com">mustafaqaddoori011@gmail.com</a></p>
+  <p>If you email us, including through Contact support or Report this answer in the app, we receive your email address and whatever your message contains. A report of an assistant answer quotes the question and the answer, and both emails state the app version. You see the whole email in your own mail app before you send it. We use it only to reply to you and to fix the problem.</p>
 </section>
 
 </div>
